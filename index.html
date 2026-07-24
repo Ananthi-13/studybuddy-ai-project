@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyBuddy AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 StudyBuddy AI</h1>
+        <p>Smart Learning with Flashcards, Spaced Repetition & Pomodoro</p>
+    </header>
+
+    <!-- Flashcards -->
+    <section class="card">
+        <h2>📖 Flashcards</h2>
+
+        <div id="flashcard">
+            <h3 id="question">What is Artificial Intelligence?</h3>
+            <p id="answer">Artificial Intelligence is the simulation of human intelligence by machines.</p>
+        </div>
+
+        <button onclick="nextCard()">Next Card</button>
+    </section>
+
+    <!-- Spaced Repetition -->
+    <section class="card">
+        <h2>🧠 Today's Revision</h2>
+        <ul>
+            <li>✅ Artificial Intelligence</li>
+            <li>✅ Cloud Computing</li>
+            <li>✅ HTML Basics</li>
+            <li>✅ CSS Styling</li>
+            <li>✅ JavaScript Fundamentals</li>
+        </ul>
+    </section>
+
+    <!-- Pomodoro Timer -->
+    <section class="card">
+        <h2>🍅 Pomodoro Timer</h2>
+
+        <h1 id="timer">25:00</h1>
+
+        <button onclick="startTimer()">Start</button>
+        <button onclick="pauseTimer()">Pause</button>
+        <button onclick="resetTimer()">Reset</button>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="card">
+        <h2>📊 Progress Dashboard</h2>
+
+        <p>Flashcards Completed</p>
+
+        <progress value="40" max="100"></progress>
+
+        <p>40%</p>
+
+        <p>🔥 Study Streak: 5 Days</p>
+
+        <p>🎯 Goal: 2 / 5 Cards Completed</p>
+    </section>
+
+    <footer>
+        <p>© 2026 StudyBuddy AI | IBM SB AICTE CSRBOX Project</p>
+    </footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
